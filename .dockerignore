@@ -1,0 +1,10 @@
+.git
+.gitignore
+node_modules
+.DS_Store
+.file-versions
+.od-frames
+.od-skills
+*.artifact.json
+package.json
+package-lock.json
