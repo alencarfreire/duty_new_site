@@ -1,0 +1,20 @@
+[
+  {
+    "file": "hero.jpg",
+    "source": "Generated with the built-in image generation tool",
+    "purpose": "Illustrative image; not a photograph of a real Duty Connections project",
+    "prompt": "Create a premium photorealistic editorial architectural photograph for a commercial plumbing and heating contractor website. A generic illustrative facility, NOT a documented real company project. Cohesive visual style: graphite and slate blue architecture, realistic brushed steel and warm brass/copper details, restrained golden highlights, clean neutral illumination with strong tonal depth. Real physical materials, credible construction, natural perspective, technically plausible plumbing connections, no sci-fi equipment, no excessive pipes, no clutter. No people, no lettering, no text, no logos, no watermarks. Hero image: a beautifully organized commercial building mechanical plant room viewed from its entry, with an unobstructed central aisle, neat insulated piping and a small group of coordinated mechanical equipment, structural ceiling and walls visible. Wide architectural lens, realistic spacious composition, landscape 4:3 aspect ratio. A clear finished photograph filling the frame, not a collage or graphic design."
+  },
+  {
+    "file": "plumbing.jpg",
+    "source": "Generated with the built-in image generation tool",
+    "purpose": "Illustrative image; not a photograph of a real Duty Connections project",
+    "prompt": "Create a premium photorealistic editorial architectural photograph for a commercial plumbing and heating contractor website. A generic illustrative facility, NOT a documented real company project. Cohesive visual style: graphite and slate blue architecture, realistic brushed steel and warm brass/copper details, restrained golden highlights, clean neutral illumination with strong tonal depth. Real physical materials, credible construction, natural perspective, technically plausible plumbing connections, no sci-fi equipment, no excessive pipes, no clutter. No people, no lettering, no text, no logos, no watermarks. Service image: close-to-medium view of an expertly installed commercial water distribution manifold, copper and brass pipe connections, well-spaced shutoff valves and a few readable-looking but unlettered analog pressure gauges, against a graphite wall. Parallel lines and precise fittings, shallow natural depth of field without hiding the installation. Landscape 2:1 aspect ratio. A complete finished photographic scene, no cutaway diagram."
+  },
+  {
+    "file": "heating.jpg",
+    "source": "Generated with the built-in image generation tool",
+    "purpose": "Illustrative image; not a photograph of a real Duty Connections project",
+    "prompt": "Create a premium photorealistic editorial architectural photograph for a commercial plumbing and heating contractor website. A generic illustrative facility, NOT a documented real company project. Cohesive visual style: graphite and slate blue architecture, realistic brushed steel and warm brass/copper details, restrained golden highlights, clean neutral illumination with strong tonal depth. Real physical materials, credible construction, natural perspective, technically plausible plumbing connections, no sci-fi equipment, no excessive pipes, no clutter. No people, no lettering, no text, no logos, no watermarks. Service image: a pair of modern unbranded commercial high-efficiency boilers in an immaculate mechanical room, clear safe service space, properly supported insulated hydronic supply and return lines, plausible exhaust connections, subtle brass fittings. Three-quarter architectural view with visible floor and ceiling context. Landscape 2:1 aspect ratio. A complete finished photographic scene, no cutaway diagram."
+  }
+]

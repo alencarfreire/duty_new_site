@@ -1,0 +1,13 @@
+@import "tailwindcss" source(none);
+@source "./index.html";
+@source "./services.html";
+@source "./plumbing.html";
+@source "./heating.html";
+@source "./process.html";
+@source "./client-success.html";
+@source "./estimate.html";
+@plugin "daisyui" {
+  themes: false;
+  include: button, input, select, textarea;
+  logs: false;
+}

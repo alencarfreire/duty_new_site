@@ -1,0 +1,12 @@
+{
+  "name": "duty-connections-website",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ui.css -o assets/vendor/ui.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "daisyui": "5.7.50",
+    "tailwindcss": "4.3.3"
+  }
+}

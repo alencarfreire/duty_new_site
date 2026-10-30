@@ -1,0 +1,56 @@
+{
+  "source": "https://fonts.google.com/specimen/Manrope",
+  "stylesheet": "https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap",
+  "license": "SIL Open Font License 1.1",
+  "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+  "files": [
+    {
+      "file": "manrope-variable-cyrillic-ext.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSvfedN62Zw.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 2584
+    },
+    {
+      "file": "manrope-variable-cyrillic.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 14368
+    },
+    {
+      "file": "manrope-variable-greek.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSvfedN62Zw.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 9308
+    },
+    {
+      "file": "manrope-variable-vietnamese.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSvfedN62Zw.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 8356
+    },
+    {
+      "file": "manrope-variable-latin-ext.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 15212
+    },
+    {
+      "file": "manrope-variable-latin.woff2",
+      "sourceUrl": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+      "family": "Manrope",
+      "version": "v23",
+      "weights": "400\u2013800",
+      "bytes": 24436
+    }
+  ]
+}

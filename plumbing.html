@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="duty">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#18212b"><title>Commercial &amp; Multi-Family Plumbing Services | Duty Connections Corp.</title><meta name="description" content="We perform high-capacity system upgrades. Our master-licensed team delivers plumbing solutions in strict code compliance, increasing long-term reliability."><link rel="preload" href="assets/fonts/manrope-variable-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="assets/vendor/ui.css"><style>/* OD-LAYOUT-PRIMITIVES v1 — structure only: display, flex/grid, overflow, wrapping, ratio, geometry.
+   Put this @layer first; product CSS outside the layer wins ordinary layout rules.
+   Native hidden and closed-dialog states take precedence over component display rules. */
+@layer od-layout {
+  [hidden]:not([hidden="until-found" i]) { display: none !important; }
+  dialog:not([open]) { display: none !important; }
+
+  :where(.od-stack,.od-row,.od-row-top,.od-cluster,.od-grid,.od-field,.od-stat,.od-cell,.od-tile) > :where(*) { min-width: 0; }
+
+  /* containers */
+  .od-stack   { display: flex; flex-direction: column; gap: var(--od-gap, 8px); }
+  .od-row     { display: flex; align-items: center; gap: var(--od-gap, 8px); }
+  .od-row-top { display: flex; align-items: flex-start; gap: var(--od-gap, 8px); }
+  .od-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--od-gap, 8px); }
+  .od-fill    { flex: 1 1 0; min-width: 0; }
+  .od-fixed   { flex: none; }
+  .od-grid    { display: grid; gap: var(--od-gap, 12px); grid-template-columns: repeat(var(--od-cols, 3), minmax(0, 1fr)); }
+
+  /* stacked information: each piece is its own line — never sibling inline spans */
+  .od-stat, .od-field, .od-cell { display: grid; gap: var(--od-gap, 2px); }
+  :where(.od-stat,.od-field,.od-cell) > :where(*) { display: block; }
+  .od-tile { display: grid; grid-template-rows: auto 1fr; }
+  :where(.od-tile) > :where(*) { display: block; }
+
+  /* media keeps its intrinsic ratio by default; never a distorted or cropped
+     cover by accident. height:auto lets the ratio win over an <img height="…">
+     attribute. Cropping to a uniform box is an explicit opt-in: set --od-ratio
+     AND add .od-media-cover together (per the core rule, only where a crop is
+     deliberate — tile thumbs, decorative fills — never on full-frame content). */
+  .od-media { display: block; width: 100%; height: auto; aspect-ratio: var(--od-ratio, auto); }
+  .od-media-cover { object-fit: cover; }
+
+  /* functional inline SVG icons opt into bounded geometry; content SVGs keep their own */
+  .od-icon { display: inline-block; inline-size: var(--od-icon-size, 1em); block-size: var(--od-icon-size, 1em); flex: none; }
+
+  /* data text only — authored copy is rewritten to its budget instead */
+  .od-truncate { display: block; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .od-clamp-2, .od-clamp-3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .od-clamp-2 { -webkit-line-clamp: 2; }
+  .od-clamp-3 { -webkit-line-clamp: 3; }
+  .od-lines-2 { min-height: calc(2 * 1.4em); }   /* block-level reservation for a shared baseline */
+  .od-nowrap  { white-space: nowrap; }           /* 数字+单位 · 价格+起 · 日期+星期 */
+  .od-keep    { word-break: keep-all; overflow-wrap: anywhere; } /* CJK labels break at spaces / <wbr> first */
+
+  /* screen skeleton (optional): bars take their own space, the middle scrolls — no padding guessed for chrome */
+  .od-screen { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }
+  .od-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+
+  /* horizontal rail: the next item peeks at the edge; trailing room survives overflow */
+  .od-rail { display: flex; gap: var(--od-gap, 8px); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
+             padding-inline: var(--od-rail-pad, 16px); scroll-padding-inline: var(--od-rail-pad, 16px); }
+  .od-rail::-webkit-scrollbar { display: none; }
+  :where(.od-rail) > :where(*) { flex: none; scroll-snap-align: start; }
+  :where(.od-rail) > :where(:last-child) { margin-inline-end: var(--od-rail-pad, 16px); }
+
+  .od-spacer { flex: none; visibility: hidden; pointer-events: none; }
+  .od-touch  { min-width: 44px; min-height: 44px; }
+}
+:root [hidden]:where(:not([hidden="until-found" i])) { display: none; }
+/* /OD-LAYOUT-PRIMITIVES v1 */
+</style><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Duty Connections home"><img class="brand-logo" src="assets/brand/duty-logo.webp" width="784" height="604" alt="Duty Connections Group"></a><nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="services.html">Services</a><a href="process.html">Professional Process</a><a href="client-success.html">Client Success</a></nav><a class="header-action btn" href="estimate.html">Request Estimate <svg class="od-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a><button class="menu-toggle btn" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><svg class="od-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><nav id="mobile-menu" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="index.html">Home</a><a href="index.html#about">About</a><a href="services.html">Services</a><a href="process.html">Professional Process</a><a href="client-success.html">Client Success</a><a href="estimate.html">Request Estimate</a></nav></header><main id="main"><section class="page-hero"><div class="wrap"><div class="eyebrow">Commercial &amp; Multi-Family Plumbing Services</div><h1>Plumbing Failures Threaten Your Bottom Line and Compliance</h1></div></section><section class="section wrap reading-grid"><div class="reading-copy"><p>In a commercial or multifamily property, a failing pipe, outdated plumbing system or improper installation is more than an inconvenience it is a business risk.</p><p>Plumbing failures can lead to operational downtime, tenant complaints, costly repairs, compliance issues and unexpected disruptions that impact both revenue and property performance.</p><p>That is why your plumbing infrastructure should be managed by licensed, insured professionals who focus on proactive solutions rather than temporary fixes.</p><p>Duty Connections Corp. delivers commercial plumbing services backed by technical expertise, organized execution and a commitment to getting the job done right the first time.</p></div><div class="reading-image"><img class="od-media " src="assets/generated/plumbing-800.webp" width="1600" height="800" alt="AI-generated illustration of commercial copper piping, brass valves, and pressure gauges" fetchpriority="high" srcset="assets/generated/plumbing-480.webp 480w, assets/generated/plumbing-800.webp 800w, assets/generated/plumbing-1600.webp 1600w" sizes="(max-width: 800px) calc(100vw - 48px), (max-width: 1600px) 44vw, 696px" decoding="async"></div></section><section class="detail-solutions section"><div class="wrap"><h2>Our Commercial Plumbing Solutions Include:</h2><ol class="solutions-list"><li><span class="list-number">01</span><span>Commercial Pipe Replacement &amp; System Upgrades</span></li><li><span class="list-number">02</span><span>Preventive Maintenance Agreements (PMAs)</span></li><li><span class="list-number">03</span><span>Plumbing for Tenant Improvements (TI) and Commercial Construction Projects</span></li><li><span class="list-number">04</span><span>Code Violation Corrections and Permit Compliance Support</span></li><li><span class="list-number">05</span><span>High-Capacity Water Line Services</span></li><li><span class="list-number">06</span><span>Commercial Plumbing Repairs</span></li><li><span class="list-number">07</span><span>Multifamily Plumbing Solutions</span></li></ol></div></section><section class="section wrap"><div class="center-reading reading-copy"><h2>Reliable Plumbing Solutions Built for Long-Term Performance</h2><p>Effective plumbing is about more than solving today&#x27;s problem.</p><p>It is about protecting your property, reducing future risks and ensuring critical systems continue operating safely and efficiently.</p><p>Our team focuses on clean execution, clear communication, code-compliant workmanship and long-term solutions that support the performance of commercial and multifamily properties across Massachusetts and New Hampshire.</p><div class="inline-cta"><a class="btn btn-primary" href="estimate.html?service=Commercial%20plumbing">Request an estimate <svg class="od-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div><a class="related-link" href="services.html">View all services <svg class="od-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div></section></main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="brand" href="index.html" aria-label="Duty Connections home"><img class="brand-logo" src="assets/brand/duty-logo.webp" width="784" height="604" alt="Duty Connections Group"></a><p class="footer-tagline">Plumbing, Heating &amp; Construction Management.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="services.html">Services</a><a href="process.html">Professional Process</a><a href="client-success.html">Client Success</a><a href="estimate.html">Request Estimate</a></nav></div><div class="footer-bottom"><span>Copyright (c) 2026 Duty Connections</span><span>Licensed &amp; insured · Massachusetts &amp; New Hampshire</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>

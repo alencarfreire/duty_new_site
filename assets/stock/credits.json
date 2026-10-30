@@ -1,0 +1,26 @@
+[
+  {
+    "id": "hero",
+    "query": "modern commercial building glass facade architecture low angle",
+    "status": "ok",
+    "provider": "pexels",
+    "path": "assets/stock/hero.jpg",
+    "alt": "Low-angle view of a modern glass building facade with surrounding greenery.",
+    "author": "Lukman Hakim",
+    "authorUrl": "https://www.pexels.com/@lukman-hakim-385495290",
+    "sourceUrl": "https://www.pexels.com/photo/low-angle-shot-of-a-glass-building-14700127/",
+    "license": "Pexels License (https://www.pexels.com/license/)"
+  },
+  {
+    "id": "mechanical",
+    "query": "industrial mechanical room pipes heating plumbing",
+    "status": "ok",
+    "provider": "pexels",
+    "path": "assets/stock/mechanical.jpg",
+    "alt": "Detailed view of an industrial plumbing system featuring multiple pressure gauges and steel pipes.",
+    "author": "SpaceX",
+    "authorUrl": "https://www.pexels.com/@spacex",
+    "sourceUrl": "https://www.pexels.com/photo/steel-pipe-lines-with-pressure-gauge-586019/",
+    "license": "Pexels License (https://www.pexels.com/license/)"
+  }
+]
