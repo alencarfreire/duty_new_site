@@ -17,11 +17,14 @@ Não troque de modelo nem de provedor. Reporte o bloqueio e pare.
 
 | Pasta | Conteúdo | Uso |
 | :--- | :--- | :--- |
-| `assets/original/` | `hero.webp`, `plumbing.webp`, `heating.webp`, `about.webp` + `credits.json` | imagens de origem |
+| `assets/original/` | `about.webp` + `credits.json` (com atestação do cliente) | **usada** por `index.html` |
 | `assets/generated/` | derivadas `-480`, `-800`, `-1600` `.webp` + `.jpg` + `credits.json` | **usadas pelas páginas** |
-| `assets/stock/` | `hero.jpg`, `mechanical.jpg` + `credits.json` | **não referenciadas** — não use |
+| `assets/stock/` | só `credits.json` (atribuição Pexels das fotos removidas) | não referenciado — **fica**, não apague |
 | `assets/brand/` | logo, favicons (16/32/48/ico), `og-share.jpg` 1200×630, `credits.json` | usados |
-| `logoduty.webp` (raiz) | 280 KB | **não referenciado** — arquivo morto |
+
+Removidos em 14/11/2026 por não terem referência: `assets/original/{hero,plumbing,heating}.webp`,
+as fotos de `assets/stock/` e `logoduty.webp` na raiz. Não recrie duplicata de logo nem foto
+"de apoio" sem referência — o site só publica o que alguma página carrega.
 
 Ferramentas disponíveis: `cwebp`, `sips`, `magick`, `rg`.
 

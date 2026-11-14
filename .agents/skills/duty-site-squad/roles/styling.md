@@ -42,7 +42,7 @@ não visual de produto — **não edite esse bloco por gosto**.
 
 - Os `*.html` (papel Page Markup) — se precisar de classe nova, peça no relatório
 - `script.js`, `assets/**`, `Dockerfile`, `nginx.conf`, `package.json`
-- `assets/vendor/daisyui.css` e `assets/vendor/tailwind.js` — não são usados por nenhuma página
+- `assets/vendor/daisyui.css` e `assets/vendor/tailwind.js` — foram removidos em 14/11/2026; não recrie (o daisyUI resolve de `node_modules` via `@plugin`)
 
 ## Invariantes (bloqueantes)
 

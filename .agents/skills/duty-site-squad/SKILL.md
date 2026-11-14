@@ -53,20 +53,25 @@ ui.css                    entrada do Tailwind (fonte) — @source por página
 script.js                 menu mobile + formulário de estimate
 assets/vendor/ui.css      GERADO por npm run build:css — nunca editar
 assets/fonts/             Manrope woff2 + fonts.css + OFL/credits
-assets/original/          imagens originais (about.webp, hero.webp, …)
+assets/original/          imagem em uso (about.webp) + credits com atestação do cliente
 assets/generated/         derivadas 480/800/1600 + jpg + credits.json (proveniência)
 assets/brand/             logo, favicons, og-share.jpg, credits
-assets/stock/             imagens de apoio + credits
+assets/stock/             só credits.json (atribuição das fotos removidas)
 Dockerfile, nginx.conf    deploy Dokploy (funcional; não mexer sem motivo)
 .dockerignore             contexto do build
 ```
 
-### Peso morto conhecido (não "reviver" por acidente)
+### Limpeza já feita (não reintroduzir)
 
-`assets/vendor/daisyui.css` (1.1 MB), `assets/vendor/tailwind.js` (281 KB),
-`assets/stock/*` (336 KB) e `logoduty.webp` (280 KB) **não são referenciados** por
-nenhuma página. São candidatos a limpeza numa rodada própria, com autorização —
-não os use como se fossem fonte de estilo ou de imagem.
+Em 14/11/2026 saíram do repositório, por não serem referenciados por nenhuma
+página: `assets/vendor/daisyui.css`, `assets/vendor/tailwind.js`, as fotos de
+`assets/stock/`, `logoduty.webp` (duplicata do logo na raiz) e três originais sem
+uso em `assets/original/`. Total: ~2,8 MB.
+
+Não recrie nenhum deles. O daisyUI vem de `node_modules` via `@plugin` em
+`ui.css`; CSS e JS vendorizados na raiz são peso morto que ninguém carrega.
+`assets/stock/credits.json` fica de propósito: é o registro de atribuição das
+fotos Pexels removidas, e apagar rastro de licença não é limpeza.
 
 ## 2. Invariantes críticas (violação = entrega bloqueada)
 

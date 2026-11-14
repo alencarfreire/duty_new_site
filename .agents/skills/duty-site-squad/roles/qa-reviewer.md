@@ -58,7 +58,7 @@ linha o que mudou e verifique o que **não** mudou mas deveria (as outras 6 pág
 - [ ] Paleta continua navy/gold; `theme-color` continua `#18212b`.
 - [ ] `styles.css` continua carregado **depois** de `assets/vendor/ui.css`.
 - [ ] Toda imagem referenciada existe; `srcset` com 480/800/1600; `fetchpriority` só no hero.
-- [ ] Nenhum arquivo morto foi "revivido" por acidente (`daisyui.css`, `tailwind.js`, `assets/stock`, `logoduty.webp`).
+- [ ] Nenhum CSS/JS vendorizado voltou para `assets/vendor/` e nenhuma cópia de logo reapareceu na raiz (foram removidos em 14/11/2026 por serem peso morto).
 
 ### E. Integridade técnica
 

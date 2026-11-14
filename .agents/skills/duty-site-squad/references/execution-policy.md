@@ -97,7 +97,7 @@ ofereça — o visual navy/gold já está no ar.
 | Commit, push, branch, tag | autorização explícita |
 | Deploy e configuração do Dokploy | autorização + é feito no painel (sem CLI aqui) |
 | Trocar `canonical`/domínio | confirmar o domínio canônico vigente |
-| Remover arquivos mortos (`daisyui.css`, `tailwind.js`, `assets/stock`, `logoduty.webp`) | autorização (mudam o peso do deploy) |
+| Reintroduzir CSS/JS vendorizado em `assets/vendor/` ou cópia de logo na raiz | autorização (voltam como peso morto no deploy) |
 | Publicar telefone, foto ou depoimento | material fornecido e confirmado pelo cliente |
 
 ## 7. Escalonamento
