@@ -9,3 +9,12 @@ node_modules
 package.json
 package-lock.json
 .agents
+.env
+.env.example
+api
+docker-compose.yml
+AGENTS.md
+.opencode
+.t3code
+.impeccable
+.openchamber

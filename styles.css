@@ -166,16 +166,22 @@ h1 span{color:var(--gold)}
 .approach-content h2{margin:20px 0 24px}
 .approach-content>p{font-size:var(--text-ui);line-height:1.9;color:var(--silver);max-width:490px}
 .principles{margin-top:32px;display:grid}
-.principle{padding:20px 0;border-top:1px solid var(--border-dark);display:grid;grid-template-columns:32px 1fr;gap:16px}
-.principle>span{color:var(--gold);padding-top:4px}
-.principle h3{letter-spacing:-.015em;margin-bottom:8px}
-.principle p{font-size:var(--text-ui);line-height:1.8;color:var(--text-inverse-muted);max-width:400px}
+.principle{padding:20px 0;border-top:1px solid var(--border-dark)}
+.principle strong{color:var(--gold);font-weight:600}
+.principle p{font-size:var(--text-ui);line-height:1.8;color:var(--silver);max-width:unset}
 
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:96px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
 .about-heading h2{margin:20px 0 24px}
-.about-heading .eyebrow{color:var(--gold-ink)}
 .about-body>p{color:var(--muted);margin-bottom:20px}
 .about-body strong{color:var(--ink);font-weight:600}
+.about-subsections{display:grid;grid-template-columns:1fr;gap:32px;margin-top:32px}
+.about-subsection{display:flex;flex-direction:column;align-items:flex-start}
+.about-subsection h3{font-size:20px;line-height:1.3;letter-spacing:-.015em;margin-bottom:12px}
+.about-subsection p{color:var(--muted);margin-bottom:12px}
+.about-subsection ul{list-style:none;padding:0;margin:0;font-size:var(--text-body);line-height:1.75}
+.about-subsection li{position:relative;padding-left:20px;margin-bottom:8px;color:var(--muted)}
+.about-subsection li:before{content:'—';position:absolute;left:0;color:var(--gold-ink)}
+.about-subsection .text-action{margin-top:4px}
 .about-stats{display:grid;grid-template-columns:1fr 1fr;margin-top:32px;border-top:1px solid var(--line);padding-top:24px;gap:24px}
 .about-stats strong{font-size:30px;letter-spacing:-.04em;line-height:1.3}
 .about-stats small{font-size:var(--text-small);color:var(--muted);margin-top:8px}
@@ -333,7 +339,7 @@ h1{font-size:49px}
 .desktop-nav a[aria-current=page]{color:var(--gold)}
 .footer-links{flex-wrap:wrap;justify-content:flex-end;max-width:720px}
 .hero-inner{grid-template-columns:1.25fr .75fr;min-height:680px;align-items:center;padding-block:64px}
-.hero-copy h1{font-size:clamp(42px,4.5vw,68px);line-height:1.08;max-width:800px}
+.hero-copy h1{font-size:clamp(42px,4.5vw,68px);line-height:1.08;max-width:800px;margin-top:0}
 .hero-description{font-size:var(--text-body);max-width:560px}
 .hero-original-media{display:grid;justify-items:center;gap:24px;min-width:0}
 .hero-original-media img{max-width:438px;width:100%;height:auto}
@@ -345,15 +351,14 @@ h1{font-size:49px}
 .original-service-body{padding:32px;display:flex;flex-direction:column;flex:1}
 .original-service .eyebrow{font-size:var(--text-small);margin-bottom:20px;color:var(--muted)}
 .original-service :is(h2,h3){font-size:30px;line-height:1.2}
+.service-lead{font-size:18px;line-height:1.6;font-weight:500;font-style:italic;color:var(--brand-slate);margin:12px 0 16px}
+.service-lead em{font-style:inherit}
 .original-service p{font-size:var(--text-body);line-height:1.75}
 .original-service a{gap:24px;line-height:1.6;font-size:var(--text-ui)}
 .original-about-image{margin-top:32px;max-width:400px}
 .about-body>p{font-size:var(--text-body);line-height:1.75}
-.about-body>p:last-of-type{font-weight:600;color:var(--ink)}
 .approach-section .approach-grid{align-items:start}
 .approach-content>p,.principle p{font-size:var(--text-body);line-height:1.75;max-width:unset}
-.principle h3{font-size:20px;line-height:1.3}
-.principle>span{font-size:var(--text-ui)}
 .approach-summary h2{margin-block:20px 24px}
 .approach-summary>p{color:var(--silver);font-size:var(--text-body);line-height:1.75}
 .approach-summary .text-action{margin-top:32px;color:var(--gold)}
@@ -446,6 +451,7 @@ h1{font-size:49px}
 .hero-original-media img{max-width:100%}
 .hero-description{font-size:var(--text-body)}
 .original-service-body{padding:24px}
+.service-lead{font-size:var(--text-body)}
 .page-process-steps,.values-grid,.proof-categories,.solutions-list{grid-template-columns:1fr}
 .reading-image{padding:16px}
 .page-hero h1{font-size:40px}

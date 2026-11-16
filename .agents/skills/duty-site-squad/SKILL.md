@@ -98,6 +98,7 @@ Antes de cada `delegate_task`, leia `roles/<papel>.md` e injete o arquivo inteir
 | **Page Markup** | `roles/page-markup.md` | Estrutura HTML, head/OG/canonical, nav/footer, formulário, acessibilidade de marcação | `implementation` | `kimi-k2.7-code` — |
 | **Styling** | `roles/styling.md` | `styles.css`, `ui.css` (entrada Tailwind), regenerar `assets/vendor/ui.css`, responsividade | `implementation` | `deepseek-v4.1-flash` `high` |
 | **Assets Pipeline** | `roles/assets-pipeline.md` | Novas imagens, derivadas 480/800/1600, `credits.json`, favicons, logo | `general` | `glm-5.3-flash` `low` |
+| **Estimate Endpoint** | `roles/estimate-endpoint.md` | Serviço HTTP do formulário (`api/`), compose, rota `/api/` no nginx, envio via Brevo | `implementation` | `kimi-k2.7-code` — |
 | **Verification** | `roles/verification.md` | Servir o site, bater nas 7 rotas, conferir paridade de head, validar CSS gerado, build Docker | `test` | `minimax-m3.1-flash` `high` |
 | **QA Reviewer** | `roles/qa-reviewer.md` | Auditoria final read-only: claims, a11y, consistência entre páginas, artefatos gerados | `review` | `kimi-k3` `max` |
 

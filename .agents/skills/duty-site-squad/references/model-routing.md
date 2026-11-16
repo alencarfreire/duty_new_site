@@ -11,6 +11,7 @@ milhão de tokens** (entrada / saída / leitura de cache).
 | Content Fidelity | `implementation` | `opencode-go/deepseek-v4.1-flash` | `high` | 0.15 / 0.60 |
 | Page Markup | `implementation` | `opencode-go/kimi-k2.7-code` | — (sem variante) | 0.95 / 4.00 |
 | Styling | `implementation` | `opencode-go/deepseek-v4.1-flash` | `high` | 0.15 / 0.60 |
+| Estimate Endpoint | `implementation` | `opencode-go/kimi-k2.7-code` | — (sem variante) | 0.95 / 4.00 |
 | Assets Pipeline | `general` | `opencode-go/glm-5.3-flash` | `low` | 0.15 / 0.50 |
 | Verification | `test` | `opencode-go/minimax-m3.1-flash` | `high` | 0.15 / 0.60 |
 | QA Reviewer | `review` | `opencode-go/kimi-k3` | `max` (única aceita) | 3.00 / 15.00 |

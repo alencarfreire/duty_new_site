@@ -75,11 +75,13 @@
   const requestedService = new URLSearchParams(window.location.search).get('service');
   const serviceField = document.querySelector('#service');
   if (requestedService && Array.from(serviceField.options).some(option => option.value === requestedService)) serviceField.value = requestedService;
-  const fields = Array.from(form.querySelectorAll('input, select, textarea'));
+  // The honeypot is not a real field: keeping it here would leak it into the
+  // preview and into currentRequest, and the API rejects unknown keys.
+  const fields = Array.from(form.querySelectorAll('input, select, textarea')).filter(field => field.name !== '_gotcha');
   const summary = document.querySelector('#error-summary');
   const result = document.querySelector('#request-result');
   const formFields = document.querySelector('#form-fields');
-  const labels = { name: 'Full name', email: 'Work email', company: 'Company / organization', phone: 'Phone number', property: 'Property type', service: 'Service needed', location: 'Property location', details: 'Project details' };
+  const labels = { name: 'Full name', email: 'Work email', company: 'Company / organization', phone: 'Phone number', property: 'Project type', service: 'Service needed', location: 'Project location', details: 'Project details' };
   let currentRequest = null;
   function validate(field) {
     let message = '';
@@ -133,4 +135,67 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     document.querySelector('#download-status').hidden = false;
   });
+  const sendButton = document.querySelector('#send-request');
+  const sendStatus = document.querySelector('#send-status');
+  const resultTitle = document.querySelector('#result-title');
+  const resultIntro = result.querySelector('p');
+  if (sendButton) {
+    sendButton.addEventListener('click', async () => {
+      if (!currentRequest) return;
+      sendButton.disabled = true;
+      sendButton.textContent = 'Sending…';
+      form.setAttribute('aria-busy', 'true');
+      sendStatus.hidden = true;
+      const payload = { ...currentRequest, _gotcha: document.querySelector('[name="_gotcha"]').value };
+      try {
+        const response = await fetch('/api/estimate', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+        if (response.ok) {
+          const data = await response.json();
+          if (data && data.ok === true) {
+            formFields.hidden = true;
+            resultTitle.textContent = 'Your request was sent.';
+            resultIntro.innerHTML = 'We will reply to <strong>' + (currentRequest.email || '') + '</strong>. Have a plan set? Reply to that email with your drawings or a link, and we will add them to your estimate.';
+            sendButton.hidden = true;
+            sendStatus.hidden = true;
+            resultTitle.focus();
+          } else {
+            sendStatus.textContent = 'We could not send your request right now. Please try again, or download a copy and share it with us.';
+            sendStatus.hidden = false;
+          }
+        } else {
+          let message = 'We could not send your request right now. Please try again, or download a copy and share it with us.';
+          if (response.status === 422) {
+            try {
+              const data = await response.json();
+              if (data && Array.isArray(data.fields) && data.fields.length) {
+                result.hidden = true;
+                formFields.hidden = false;
+                const firstId = data.fields[0];
+                const firstField = document.querySelector('#' + firstId);
+                const firstError = document.querySelector('#' + firstId + '-error');
+                if (firstField && firstError) {
+                  firstError.textContent = 'Please check this field before sending.';
+                  firstError.hidden = false;
+                  firstField.setAttribute('aria-invalid', 'true');
+                  firstField.focus();
+                }
+                message = 'Some information needs to be corrected. Please review the highlighted field' + (data.fields.length > 1 ? 's' : '') + ' and try again.';
+              }
+            } catch (_) {}
+          } else if (response.status === 429) {
+            message = 'Too many requests. Please try again in a few minutes.';
+          }
+          sendStatus.textContent = message;
+          sendStatus.hidden = false;
+        }
+      } catch (error) {
+        sendStatus.textContent = 'We could not send your request right now. Please try again, or download a copy and share it with us.';
+        sendStatus.hidden = false;
+      } finally {
+        sendButton.disabled = false;
+        sendButton.textContent = 'Send request';
+        form.removeAttribute('aria-busy');
+      }
+    });
+  }
 })();
