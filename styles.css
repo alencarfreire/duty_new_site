@@ -599,3 +599,6 @@ h1,h2,h3{overflow-wrap:break-word}
 .work-lightbox-body .work-scope li{color:#fff}
 .work-close{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--dark);font-size:26px;line-height:1;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.work-item,.work-media img,.work-zoom{transition:none}.work-item:hover{transform:none}.work-item:hover .work-media img{transform:none}}
+.work-ai{position:absolute;left:14px;bottom:14px;background:rgba(24,33,43,.82);color:#fff;font-size:11px;font-weight:600;letter-spacing:.04em;padding:5px 9px;border-radius:3px}
+.work-note{font-size:12.5px!important;font-style:italic;color:var(--muted);margin-top:4px}
+.work-lightbox-body .work-note{color:#9aa4ae!important}

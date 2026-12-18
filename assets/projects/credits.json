@@ -1,5 +1,23 @@
 [
-  {"files": ["gas-meter-manifold-brick.webp", "gas-service-header-brick.webp", "underground-sitework-multifamily.webp", "hydronic-boiler-zoning.webp"],
-   "source": "Job-site photos supplied by Duty Connections Corp. (2026-12-18)",
-   "processing": "Resized to max 1200px, converted to WebP, all EXIF/location metadata removed"}
+  {
+    "files": [
+      "gas-meter-manifold-brick.webp",
+      "gas-service-header-brick.webp",
+      "underground-sitework-multifamily.webp",
+      "hydronic-boiler-zoning.webp"
+    ],
+    "source": "Job-site photos supplied by Duty Connections Corp. (2026-12-18)",
+    "processing": "Resized to max 1200px, converted to WebP, all EXIF/location metadata removed"
+  },
+  {
+    "files": [
+      "mechanical-room-gas-distribution.webp",
+      "gas-meter-room-multi-tenant.webp",
+      "tenant-fitout-rough-in.webp",
+      "commercial-hydronic-distribution.webp"
+    ],
+    "source": "AI-enhanced images supplied by Duty Connections Corp. (2026-12-18)",
+    "usage": "Labeled on the page as AI-enhanced, illustrative of the type of installation",
+    "processing": "Resized to max 1200px, converted to WebP, metadata removed"
+  }
 ]
