@@ -561,3 +561,41 @@ h1,h2,h3{overflow-wrap:break-word}
 .menu-toggle{display:none}
 }
 
+/* Client Success — field work gallery */
+.work-gallery-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin:56px 0 32px}
+.work-gallery-head>div:first-child{max-width:640px}
+.work-gallery-head h2{font-size:clamp(30px,3.3vw,46px);line-height:1.14;margin:10px 0 14px}
+.work-gallery-head p{color:var(--muted);line-height:1.7;font-size:16px}
+.work-filters{display:flex;flex-wrap:wrap;gap:10px}
+.work-filter{font:inherit;font-weight:600;font-size:14px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--ink);cursor:pointer;transition:background var(--ease),color var(--ease),border-color var(--ease)}
+.work-filter:hover{border-color:var(--ink)}
+.work-filter.is-active{background:var(--dark);border-color:var(--dark);color:var(--gold)}
+.work-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:28px;margin-bottom:64px}
+.work-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-box);overflow:hidden;display:flex;flex-direction:column;transition:transform 260ms ease-out,box-shadow 260ms ease-out,opacity 260ms ease-out}
+.work-item:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(24,33,43,.14)}
+.work-item[hidden]{display:none}
+.work-media{position:relative;display:block;padding:0;border:0;background:var(--dark);cursor:zoom-in;overflow:hidden}
+.work-media img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 500ms ease-out}
+.work-item:hover .work-media img{transform:scale(1.05)}
+.work-tag{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--dark);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:3px}
+.work-zoom{position:absolute;right:14px;bottom:14px;background:rgba(24,33,43,.85);color:#fff;font-size:13px;font-weight:600;padding:8px 12px;border-radius:3px;opacity:0;transform:translateY(6px);transition:opacity var(--ease),transform var(--ease)}
+.work-media:hover .work-zoom,.work-media:focus-visible .work-zoom{opacity:1;transform:none}
+.work-body{padding:22px 24px 26px;border-top:3px solid var(--gold);display:flex;flex-direction:column;gap:10px}
+.work-num{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.08em}
+.work-body h3{font-size:20px;line-height:1.3;color:var(--ink)}
+.work-meta{font-size:13px;font-weight:600;color:var(--brand-slate);text-transform:uppercase;letter-spacing:.04em}
+.work-body p{font-size:15px;line-height:1.65;color:var(--muted)}
+.work-body h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin-top:6px}
+.work-scope{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.work-scope li{position:relative;padding-left:22px;font-size:14.5px;line-height:1.55;color:var(--ink)}
+.work-scope li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--gold);border-radius:2px}
+.work-lightbox{border:0;padding:0;margin:auto;max-width:min(1100px,94vw);max-height:92vh;width:100%;background:var(--dark);color:#fff;border-radius:var(--radius-box);overflow:auto}
+.work-lightbox::backdrop{background:rgba(10,14,19,.82)}
+.work-lightbox img{display:block;width:100%;max-height:68vh;object-fit:contain;background:#0c1117}
+.work-lightbox-body{padding:22px 26px 28px}
+.work-lightbox-body h3{font-size:22px;margin-bottom:6px}
+.work-lightbox-body .work-meta{color:var(--gold)}
+.work-lightbox-body p{color:#c9d0d8;line-height:1.65;margin:10px 0}
+.work-lightbox-body .work-scope li{color:#fff}
+.work-close{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--dark);font-size:26px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.work-item,.work-media img,.work-zoom{transition:none}.work-item:hover{transform:none}.work-item:hover .work-media img{transform:none}}

@@ -199,3 +199,32 @@
     });
   }
 })();
+
+/* Client Success: project filters + lightbox */
+(() => {
+  const gallery = document.querySelector('.work-gallery');
+  if (!gallery) return;
+  const items = [...gallery.querySelectorAll('.work-item')];
+  document.querySelectorAll('.work-filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.work-filter').forEach(b => {
+        const on = b === btn; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on);
+      });
+      items.forEach(it => { it.hidden = f !== 'all' && it.dataset.category !== f; });
+    });
+  });
+  const box = document.querySelector('.work-lightbox');
+  if (!box || typeof box.showModal !== 'function') return;
+  const img = box.querySelector('img'), body = box.querySelector('.work-lightbox-body');
+  gallery.addEventListener('click', e => {
+    const media = e.target.closest('.work-media'); if (!media) return;
+    const card = media.closest('.work-item'), src = media.querySelector('img');
+    img.src = src.src; img.alt = src.alt;
+    body.innerHTML = '';
+    card.querySelectorAll('.work-body > :not(.work-num)').forEach(n => body.appendChild(n.cloneNode(true)));
+    box.showModal();
+  });
+  box.querySelector('.work-close').addEventListener('click', () => box.close());
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
+})();
